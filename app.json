@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "InFlow",
+    "slug": "inflow",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "predictiveBackGestureEnabled": false,
+      "package": "br.com.inflow.app"
+    },
+    "scheme": "inflow",
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
